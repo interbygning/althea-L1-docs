@@ -58,3 +58,4 @@
 2025-04-28 20:00:57 fix build error
 2025-10-02 10:30:15 patch vulnerability
 2025-04-20 13:14:58 adjust validation rules
+2025-01-25 10:11:42 UI improvements
